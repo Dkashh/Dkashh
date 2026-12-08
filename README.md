@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @Dkashh
+- 👋 Hi, I’m @Akash
 - 👀 I’m interested in coding
-- 🌱 I’m currently learning about app development 
+- 🌱 I’m currently learning about web development 
 - 💞️ I’m looking to collaborate on projects in your organization 
 - 📫 How to reach me:
 - akash43219@gmail.com 
